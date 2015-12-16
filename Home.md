@@ -20,12 +20,12 @@ The library is written in Java and can run on any device where a JVM is availabl
 Within a Java application, use it as a .jar library. Within any other languages, access is as command line tool. See the example below.
 
 ## PHP
-A brief example how to get diagnostics and insert some values from it into the database:
+A brief example how to get diagnostics and insert some values from it into the database.
 
 * [Connect from PHP](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-PHP) - Get diagnostics, insert in MySQL database
 
 ## Java
-A brief example how to get diagnostics in Java. Either local or remote:
+Some examples. From simple to more advanced.
 
 * [Java Local Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java)
 * [Java Remote Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java-Remote)
