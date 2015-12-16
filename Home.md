@@ -25,8 +25,10 @@ A brief example how to get diagnostics and insert some values from it into the d
 ## Java
 Some examples. From simple to more advanced.
 
-* [Java Local Simple](https://github.com/kozmoz/atag-one-api-examples/blob/master/src/main/java/ReadAtagOneLocalSimple.java) - Get diagnostics, local network
-* [Java Local Simple](https://github.com/kozmoz/atag-one-api-examples/blob/master/src/main/java/ReadAtagOneLocalSimple2.java) - Set target temperature, local network
+Link to repository: https://github.com/kozmoz/atag-one-api-examples 
+
+* [Java Local Simple 1](https://github.com/kozmoz/atag-one-api-examples/blob/master/src/main/java/ReadAtagOneLocalSimple.java) - Get diagnostics, local network
+* [Java Local Simple 2](https://github.com/kozmoz/atag-one-api-examples/blob/master/src/main/java/ReadAtagOneLocalSimple2.java) - Set target temperature, local network
 * [Java Remote Simple](https://github.com/kozmoz/atag-one-api-examples/blob/master/src/main/java/ReadAtagOneRemoteSimple.java) - Get diagnostics, remote thermostat
-* [Java Local Advanced](https://github.com/kozmoz/atag-one-api-examples/blob/master/src/main/java/ReadAtagOneLocalAdvanced2.java) - Find thermostat, show IP address and device ID, local network
-* [Java Remote Advanced](https://github.com/kozmoz/atag-one-api-examples/blob/master/src/main/java/ReadAtagOneLocalAdvanced2.java) - Connect to manually configured thermostat, get diagnostics
+* [Java Local Advanced 1](https://github.com/kozmoz/atag-one-api-examples/blob/master/src/main/java/ReadAtagOneLocalAdvanced1.java) - Find thermostat, show IP address and device ID, local network
+* [Java Remote Advanced 2](https://github.com/kozmoz/atag-one-api-examples/blob/master/src/main/java/ReadAtagOneLocalAdvanced2.java) - Connect to manually configured thermostat, get diagnostics
