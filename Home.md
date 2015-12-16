@@ -9,7 +9,8 @@ It has two modes of operation; i.e. _Local_ and _Remote_. When in local mode, it
 * Set target temperature (Local and Remote)
 
 # Protocol
-todo
+
+https://github.com/kozmoz/atag-one-api/wiki/Thermostat-Protocol
 
 # Languages
 
