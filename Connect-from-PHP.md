@@ -1,10 +1,11 @@
 Example PHP file. 
 
 1. Get diagnostics
-2. Parse JSON response
-3. Create MySQL query
-4. Insert values into database
+1. Parse JSON response
+1. Create MySQL query
+1. Insert values into database
 
+***
 
     <?php
     /**
