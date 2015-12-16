@@ -1,4 +1,6 @@
-# General
+# ATAG One API
+
+## What can it do?
 
 ATAG One API is a library and command line tool to get diagnostic data from your ATAG One thermostat or set the target temperature. 
 
