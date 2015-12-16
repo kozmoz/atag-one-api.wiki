@@ -22,11 +22,12 @@ Within a Java application, use it as a .jar library. Within any other languages,
 ## PHP
 A brief example how to get diagnostics and insert some values from it into the database:
 
-[Connect from PHP](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-PHP)
+* [Connect from PHP](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-PHP) - Read some diagnostic values and put them in a MySQL database
 
 ## Java
 A brief example how to get diagnostics in Java. Either local or remote:
 
-*[Java Local Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java)
-*[Java Remote Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java)
-*[Java Remote Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java)
+* [Java Local Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java)
+* [Java Remote Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java-Remote)
+* [Java Local Advanced](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java-Local-Advanced)
+* [Java Remote Advanced](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java-Remote-Advanced)
