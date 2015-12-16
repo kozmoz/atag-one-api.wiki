@@ -25,8 +25,8 @@ A brief example how to get diagnostics and insert some values from it into the d
 ## Java
 Some examples. From simple to more advanced.
 
-* [Java Local Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java) - Get diagnostics, local network
-* [Java Local Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java) - Set target temperature, local network
+* [Java Local Simple](https://github.com/kozmoz/atag-one-api-examples/blob/master/src/main/java/ReadAtagOneLocalSimple.java) - Get diagnostics, local network
+* [Java Local Simple](https://github.com/kozmoz/atag-one-api-examples/blob/master/src/main/java/ReadAtagOneLocalSimple2.java) - Set target temperature, local network
 * [Java Remote Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java-Remote) - Get diagnostics, remote thermostat
 * [Java Local Advanced](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java-Local-Advanced) - 
 * [Java Remote Advanced](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java-Remote-Advanced)
