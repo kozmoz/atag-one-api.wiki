@@ -9,6 +9,10 @@ todo
 
 # Languages
 
+The library is written in Java and can run on any device where a JVM is available. It requires Java version 6 or above. 
+
+Within a Java application, use it as a .jar library. Within any other languages, access is as command line tool. See the example below.
+
 ## PHP
 A brief example how to get diagnostics and insert some values from it into the database:
 
