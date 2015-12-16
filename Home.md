@@ -1,8 +1,6 @@
-# ATAG One API
+# Introduction
 
-## What can it do?
-
-ATAG One API is a library and command line tool to get diagnostic data from your ATAG One thermostat or set the target temperature. 
+**ATAG One API** is a Java library and command line tool to easily get diagnostic data from or set the target temperature at your ATAG One thermostat. 
 
 It has two modes of operation; i.e. _Local_ and _Remote_. When in local mode, it finds the thermostat in the local network automatically. When in remote mode, it connects to the ATAG One portal.
 
@@ -15,9 +13,9 @@ todo
 
 # Languages
 
-The library is written in Java and can run on any device where a JVM is available. It requires Java version 6 or above. 
+The ATAG One API library is written in Java and can run on any device where a JVM is available. It requires Java version 6 or above. 
 
-Within a Java application, use it as a .jar library. Within any other languages, access is as command line tool. See the example below.
+Within a Java application, use it as a .jar library. Within any other languages, access is as command line tool. See the examples below.
 
 ## PHP
 A brief example how to get diagnostics and insert some values from it into the database.
@@ -27,7 +25,8 @@ A brief example how to get diagnostics and insert some values from it into the d
 ## Java
 Some examples. From simple to more advanced.
 
-* [Java Local Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java)
-* [Java Remote Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java-Remote)
-* [Java Local Advanced](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java-Local-Advanced)
+* [Java Local Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java) - Get diagnostics, local network
+* [Java Local Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java) - Set target temperature, local network
+* [Java Remote Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java-Remote) - Get diagnostics, remote thermostat
+* [Java Local Advanced](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java-Local-Advanced) - 
 * [Java Remote Advanced](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java-Remote-Advanced)
