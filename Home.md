@@ -4,6 +4,10 @@ ATAG One API is a library and command line tool to get diagnostic data from your
 
 It has two modes of operation; i.e. _Local_ and _Remote_. When in local mode, it finds the thermostat in the local network automatically. When in remote mode, it connects to the ATAG One portal.
 
+## Features
+* Get diagnostic data (Local and Remote)
+* Set target temperature (Local and Remote)
+
 # Protocol
 todo
 
