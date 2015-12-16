@@ -27,4 +27,6 @@ A brief example how to get diagnostics and insert some values from it into the d
 ## Java
 A brief example how to get diagnostics in Java. Either local or remote:
 
-[Connect from Java](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java)
+*[Java Local Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java)
+*[Java Remote Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java)
+*[Java Remote Simple](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-Java)
