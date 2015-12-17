@@ -3,7 +3,7 @@
 ## UDP
 For discovery, the thermostat uses UDP. With a regular interval of approximately 10 seconds it broadcasts an UDP message to the local network to port 11,000.
 
-The contents of the message is the word "ONE" followed by a space and the Device ID. At UDP protocol level we know the receiver, so that way we kan tell at what IP to access the thermostat.
+The contents of the message is the word "ONE" followed by a space and the Device ID. At UDP protocol level we know the receiver, so we can tell at what IP address to access the thermostat at.
 
 ### Discovery Message Format
 
