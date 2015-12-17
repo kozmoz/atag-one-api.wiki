@@ -18,4 +18,25 @@ The message starts with the word ONE (3 bytes), a space (1 byte) and the device 
 
 # Control
 
-The device has a REST interface at port 10000.
+## REST Interface
+
+The thermostat has a REST interface at port 10,000.
+
+First the thermostat has to authorize the device that wants to connect
+
+### Get Authorization
+
+URL
+    http://<host>:10000/pair_message
+
+JSON Payload
+    {"pair_message":
+        {"seqnr":1,"accounts":
+            {"entries":[{
+                "user_account":"",
+                "mac_address":"6B:40:08:B6:E4:91",
+                "device_name":"MacBook",
+                "account_type":0}]
+            }
+        }
+    }
