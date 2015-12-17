@@ -10,9 +10,7 @@ It has two modes of operation; i.e. _Local_ and _Remote_. When in local mode, it
 
 # Protocol
 
-For discovery, the thermostat uses UDP. It broadcasts with in interval UDP messages to port 11,000.
-
-To get info and control the thermostat, it has a REST interface at port 10,000.
+For discovery, the thermostat uses UDP. It broadcasts with in interval UDP messages to port 11,000. To get info and control the thermostat, it has a REST interface at port 10,000.
 
 For details see
 https://github.com/kozmoz/atag-one-api/wiki/Thermostat-Protocol
