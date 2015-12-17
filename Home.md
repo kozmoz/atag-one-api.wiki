@@ -8,13 +8,6 @@ It has two modes of operation; i.e. _Local_ and _Remote_. When in local mode, it
 * Get diagnostic data (Local and Remote)
 * Set target temperature (Local and Remote)
 
-# Protocol
-
-For discovery, the thermostat uses UDP. It broadcasts with in interval UDP messages to port 11,000. To get info and control the thermostat, it has a REST interface at port 10,000.
-
-For details see
-https://github.com/kozmoz/atag-one-api/wiki/Thermostat-Protocol
-
 # Languages
 
 The ATAG One API library is written in Java and can run on any device where a JVM is available. It requires Java version 6 or above. 
@@ -36,3 +29,10 @@ Link to repository: https://github.com/kozmoz/atag-one-api-examples
 * [Java Remote Simple](https://github.com/kozmoz/atag-one-api-examples/blob/master/src/main/java/ReadAtagOneRemoteSimple.java) - Get diagnostics, remote thermostat
 * [Java Local Advanced 1](https://github.com/kozmoz/atag-one-api-examples/blob/master/src/main/java/ReadAtagOneLocalAdvanced1.java) - Find thermostat, show IP address and device ID, local network
 * [Java Remote Advanced 2](https://github.com/kozmoz/atag-one-api-examples/blob/master/src/main/java/ReadAtagOneLocalAdvanced2.java) - Connect to manually configured thermostat, get diagnostics
+
+# Thermostat Protocol
+
+How the thermostat communicates. For discovery, it uses UDP. With an regular interval it sends UDP messages to port 11,000. To get info and control the thermostat, it has a REST interface at port 10,000.
+
+For details see
+https://github.com/kozmoz/atag-one-api/wiki/Thermostat-Protocol
