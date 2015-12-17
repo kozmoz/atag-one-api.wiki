@@ -9,9 +9,11 @@ The contents of the message is the word "ONE" followed by a space and the Device
 
 The total size of the message contents is exactly 37 bytes.
 
-    +---+---+---+---+-------------------------
-    | O | N | E |   |
-    +---+---+---+---+-
+The message starts with the word ONE (3 bytes), a space (1 byte) and the device ID (33 bytes)
+
+   ONE  | [space] |                 Device ID
+:------:|:-------:|:----------------------------------------:
+3 bytes | 1 byte  | _______________ 33 bytes _______________   
 
 # Control
 
