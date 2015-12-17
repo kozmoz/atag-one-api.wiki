@@ -17,7 +17,7 @@ Within a Java application, use it as a .jar library. Within any other languages,
 ## PHP
 A brief example how to get diagnostics and insert some values from it into the database.
 
-* [Connect from PHP](https://github.com/kozmoz/atag-one-api/wiki/Connect-from-PHP) - Get diagnostics, insert in MySQL database
+* [[Connect from PHP|Connect-from-PHP]] - Get diagnostics, insert in MySQL database
 
 ## Java
 Some examples. From simple to more advanced.
@@ -34,5 +34,4 @@ Link to repository: https://github.com/kozmoz/atag-one-api-examples
 
 How the thermostat communicates. For discovery, it uses UDP. With an regular interval it sends UDP messages to port 11,000. To get info and control the thermostat, it has a REST interface at port 10,000.
 
-For details see
-https://github.com/kozmoz/atag-one-api/wiki/Thermostat-Protocol
+For details see [[Thermostat Protocol|Thermostat-Protocol]]
