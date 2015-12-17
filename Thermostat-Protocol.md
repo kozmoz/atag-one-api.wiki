@@ -14,6 +14,7 @@ The message starts with the word ONE (3 bytes), a space (1 byte) and the device 
    ONE  | [space] |                 Device ID
 :------:|:-------:|:----------------------------------------:
 3 bytes | 1 byte  | _______________ 33 bytes _______________   
+   ONE  |         |        6808-1401-3109_15-30-001-123
 
 # Control
 
