@@ -30,6 +30,7 @@ URL
     http://<host>:10000/pair_message
 
 JSON Payload
+
     {"pair_message":
         {"seqnr":1,"accounts":
             {"entries":[{
