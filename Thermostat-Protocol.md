@@ -37,7 +37,7 @@ To successfully communicate with the thermostat, the connecting device needs aut
 **Data**
 
 Model
-``` JSON
+``` Text
 {
 	"pair_message": {
 		"seqnr": [number],
