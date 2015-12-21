@@ -26,26 +26,52 @@ To successfully communicate with the thermostat, the connecting device needs aut
 
 ### Request Authorization
 
-URL 
+**URL** 
 
     http://<host>:10000/pair_message
 
-Method
+**Method**
 
     POST
 
-Data
+**Data**
+
+Model
 ``` JSON
-    {"pair_message":
-        {"seqnr":1,"accounts":
-            {"entries":[{
-                "user_account":"",
-                "mac_address":"6B:40:08:B6:E4:91",
-                "device_name":"MacBook",
-                "account_type":0}]
-            }
-        }
-    }
+{
+	"pair_message": {
+		"seqnr": [number],
+		"accounts": {
+			"entries": [
+				{
+					"user_account": [string],
+					"mac_address": [alphanumeric],
+					"device_name": [string],
+					"account_type": [number]
+				}
+			]
+		}
+	}
+}
 ```
 
-JSON documentation is based on template https://bocoup.com/weblog/documenting-your-api
+Example
+``` JSON
+{
+	"pair_message": {
+		"seqnr": 1,
+		"accounts": {
+			"entries": [
+				{
+					"user_account": "",
+					"mac_address": "61:42:08:B7:E4:90",
+					"device_name": "RaspberryPI",
+					"account_type": 0
+				}
+			]
+		}
+	}
+}
+```
+
+JSON documentation is loosely based on template https://bocoup.com/weblog/documenting-your-api
