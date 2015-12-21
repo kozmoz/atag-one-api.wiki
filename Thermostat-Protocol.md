@@ -20,13 +20,13 @@ The message starts with the word ONE (3 bytes), a space (1 byte) and the device 
 
 ## REST Interface
 
-The thermostat has a REST interface at port 10,000.
+The thermostat runs a REST service at port 10,000.
 
-First the thermostat has to authorize the device that wants to connect
+To successfully communicate with the thermostat, the connecting device needs authorization first. 
 
-### Get Authorization
+### Request Authorization
 
-URL
+URL 
     http://<host>:10000/pair_message
 
 JSON Payload
