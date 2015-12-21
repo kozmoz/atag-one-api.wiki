@@ -5,7 +5,7 @@ Example PHP file.
 1. Create MySQL query
 1. Insert values into database
 
-***
+``` PHP
 
     <?php
     /**
@@ -87,4 +87,4 @@ Example PHP file.
     }
     
     $conn->close();
-    
+```    
