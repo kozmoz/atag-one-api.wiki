@@ -28,11 +28,14 @@ To successfully communicate with the thermostat, the connecting device needs aut
 
 URL 
 
-    *POST* 
     http://<host>:10000/pair_message
 
-JSON Payload
+Method
 
+    POST
+
+Data
+``` JSON
     {"pair_message":
         {"seqnr":1,"accounts":
             {"entries":[{
@@ -43,3 +46,6 @@ JSON Payload
             }
         }
     }
+```
+
+JSON documentation is based on template https://bocoup.com/weblog/documenting-your-api
