@@ -74,4 +74,24 @@ Example
 }
 ```
 
+**Success Response**
+
+The pair reply `acc_status` is the result of the authorization request.
+
+When access granted:
+``` JSON
+{ "pair_reply":{ "seqnr":1,"acc_status":2} }
+```
+
+When access pending; the user has not granted and not denied the authorization request:
+``` JSON
+{ "pair_reply":{ "seqnr":1,"acc_status":1} }
+```
+
+When access denied; the user has denied authorization:
+``` JSON
+{ "pair_reply":{ "seqnr":1,"acc_status":3} }
+```
+
+
 JSON documentation is loosely based on template https://bocoup.com/weblog/documenting-your-api
