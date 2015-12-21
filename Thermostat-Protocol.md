@@ -28,7 +28,8 @@ To successfully communicate with the thermostat, the connecting device needs aut
 
 URL 
 
-    POST http://<host>:10000/pair_message
+    *POST* 
+    http://<host>:10000/pair_message
 
 JSON Payload
 
