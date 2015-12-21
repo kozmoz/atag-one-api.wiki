@@ -38,8 +38,8 @@ The user has to grant authorization to a device that wants to connect. When the 
 
 **Data**
 
-Data model of REST JSON body payload.
-All fields are required.
+Data model of REST JSON body payload.  
+*All fields are required.*
 
 Name                    | Type   | Description
 :-----------------------|:-------|:----------------------------------------------------
