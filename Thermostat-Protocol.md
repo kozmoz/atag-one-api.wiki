@@ -41,13 +41,15 @@ The user has to grant authorization to a device that wants to connect. When the 
 Data model of REST JSON body payload.
 All fields are required.
 
-Name                                          | Type   | Description
-:---------------------------------------------|:-------|:----------------------------------------------------
-pair_message.seqnr                            | Int    | Set to 1
-pair_message.accounts.entries[].user_account | String | Email address of Atag Portal account. May be empty
-pair_message.accounts.entries[].mac_address  | String | Unique identification of connection device
-pair_message.accounts.entries[].device_name  | String | Name to show on thermostat display
-pair_message.accounts.entries[].account_type | Int    | Type of account. 0 = user, 1 = service
+Name                    | Type   | Description
+:-----------------------|:-------|:----------------------------------------------------
+/pair_message           | edge   | 
+.seqnr                  | Int    | Set to 1
+/pair_message/accounts  | edge   | 
+.entries[].user_account | String | Email address of Atag Portal account. May be empty
+.entries[].mac_address  | String | Unique identification of connection device
+.entries[].device_name  | String | Name to show on thermostat display
+.entries[].account_type | Int    | Type of account. 0 = user, 1 = service
 
 Example
 
