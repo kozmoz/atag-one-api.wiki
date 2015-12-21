@@ -26,7 +26,7 @@ To successfully communicate with the thermostat, the connecting device needs aut
 
 ### Request Authorization
 
-The user has to grant authorization to a device that wants to connect. When the authorization request is send, the user has to physically push the "Okay" button at the thermostat.
+The user has to grant authorization to a device that wants to connect. When the authorization request is send, the user has to physically push the "Yes" button at the thermostat when is asks for permission.
 
 **URL** 
 
@@ -39,23 +39,11 @@ The user has to grant authorization to a device that wants to connect. When the 
 **Data**
 
 Model
-``` Text
-{
-	"pair_message": {
-		"seqnr": [number],
-		"accounts": {
-			"entries": [
-				{
-					"user_account": [string],
-					"mac_address": [alphanumeric],
-					"device_name": [string],
-					"account_type": [number]
-				}
-			]
-		}
-	}
-}
-```
+
+   Name  | Type |                 Description
+:-------|:--------|:----------------------------------------
+   pair_message. seqnr  | Int        |       - 
+
 
 Example
 ``` JSON
