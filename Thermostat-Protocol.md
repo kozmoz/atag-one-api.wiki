@@ -26,6 +26,8 @@ To successfully communicate with the thermostat, the connecting device needs aut
 
 ### Request Authorization
 
+The user has to grant authorization to a device that wants to connect. When the authorization request is send, the user has to physically push the "Okay" button at the thermostat.
+
 **URL** 
 
     http://<host>:10000/pair_message
@@ -76,21 +78,36 @@ Example
 
 **Success Response**
 
-The pair reply `acc_status` is the result of the authorization request.
+The pair reply `acc_status` field contains the result of the authorization request.
 
 When access granted:
 ``` JSON
-{ "pair_reply":{ "seqnr":1,"acc_status":2} }
+{
+	"pair_reply": {
+		"seqnr": 1,
+		"acc_status": 2
+	}
+}
 ```
 
 When access pending; the user has not granted and not denied the authorization request:
 ``` JSON
-{ "pair_reply":{ "seqnr":1,"acc_status":1} }
+{
+	"pair_reply": {
+		"seqnr": 1,
+		"acc_status": 1
+	}
+}
 ```
 
-When access denied; the user has denied authorization:
+When access denied; the user has denied the authorization request:
 ``` JSON
-{ "pair_reply":{ "seqnr":1,"acc_status":3} }
+{
+	"pair_reply": {
+		"seqnr": 1,
+		"acc_status": 3
+	}
+}
 ```
 
 
