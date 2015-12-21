@@ -41,12 +41,12 @@ The user has to grant authorization to a device that wants to connect. When the 
 Data model of REST JSON body payload.
 
 Name                                         | Type   | Required |                 Description
-:--------------------------------------------|:-------|:--:|:--------------------------------------------------
-pair_message.seqnr                           | Int    | Y | Set to 1
-pair_message.accounts.entries[].user_account | String | Y | Email address of Atag Portal account. May be empty
-pair_message.accounts.entries[].mac_address  | String | Y | Unique identification of connection device
-pair_message.accounts.entries[].device_name  | String | Y | Name to show on thermostat display
-pair_message.accounts.entries[].account_type | Int    | Y | Type of account. 0 = user, 1 = service
+:---------------------------------------------|:-------|:--:|:--------------------------------------------------
+pair_message.seqnr                            | Int    | Y | Set to 1
+pair_message.accounts.entries[] .user_account | String | Y | Email address of Atag Portal account. May be empty
+pair_message.accounts.entries[] .mac_address  | String | Y | Unique identification of connection device
+pair_message.accounts.entries[] .device_name  | String | Y | Name to show on thermostat display
+pair_message.accounts.entries[] .account_type | Int    | Y | Type of account. 0 = user, 1 = service
 
 Example
 
@@ -77,15 +77,15 @@ Name                  | Type   | Required |                 Description
 pair_reply.seqnr      | Int    |    Y     | Set to 1
 pair_reply.acc_status | Int    |    Y     | Result of auth request. 1 = pending, 2 = granted, 3 = denied
 
-When access status is *pending*, the user has yet not granted or not denied the authorization request.
+When access status is *pending*, the user has not yet granted or denied the authorization request.
 
-Example of successful granted response
+Example
 
 ``` JSON
 {
 	"pair_reply": {
 		"seqnr": 1,
-		"acc_status": 2
+		"acc_status": 1
 	}
 }
 ```
