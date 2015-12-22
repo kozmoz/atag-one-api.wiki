@@ -154,7 +154,7 @@ Name                      | Type   | Description
 /retrieve_reply           | -      | 
 .seqnr                    | Int    | Set to 0
                           | -      | 
-.status.device_id         | String | Unique identification of connecting device (See Authorization)
+.status.device_id         | String | Unique identification of connecting device
 .status.device_status     | Int    | _todo_
 .status.connection_status | Int    | _todo_
 .status.date_time         | Long   | Current time in seconds sinds 2000
