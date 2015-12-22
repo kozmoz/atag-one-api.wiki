@@ -153,6 +153,7 @@ Name                      | Type   | Description
 :-------------------------|:-------|:------------------------------------------------------
 /retrieve_reply           | -      | 
 .seqnr                    | Int    | Set to 0
+.acc_status               | Int    | Result of auth request. 1=*pending*, 2=*granted*, 3=*denied*
                           | -      | 
 .status.device_id         | String | Unique identification of connecting device
 .status.device_status     | Int    | _todo_
@@ -205,41 +206,57 @@ Name                      | Type   | Description
 .dhw_schedule.base_temp   | Int    | DHW schedule base temperature
 .dhw_schedule.entries     | Int[]  | _todo_
                           | -      | 
-.configuration.report_url   | String | URL of location the thermostat reports to (SSL/https)
-.configuration.download_url | String | URL for firmware updates (http)  
-.configuration.boiler_id    | String | Boiler ID  
-.configuration.boiler_det_type | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
-.configuration.language | Int | _todo_  
+.configuration.report_url           | String | URL of location the thermostat reports to (SSL/https)
+.configuration.download_url         | String | URL for firmware updates (http)  
+.configuration.boiler_id            | String | Boiler ID  
+.configuration.boiler_det_type      | Int    | _todo_  
+.configuration.language             | Int    | _todo_  
+.configuration.pressure_unit        | Int    | _todo_  
+.configuration.temp_unit            | Int    | _todo_  
+.configuration.time_format          | Int    | _todo_  
+.configuration.time_zone            | Int    | _todo_  
+.configuration.summer_eco_mode      | Int    | _todo_  
+.configuration.summer_eco_temp      | Int    | _todo_  
+.configuration.shower_time_mode     | Int    | _todo_  
+.configuration.comfort_settings     | Int    | _todo_  
+.configuration.room_temp_offs       | Int    | _todo_  
+.configuration.outs_temp_offs       | Int    | _todo_  
+.configuration.ch_temp_max          | Int    | _todo_  
+.configuration.ch_vacation_temp     | Int    | _todo_  
+.configuration.start_vacation       | Int    | _todo_  
+.configuration.wd_k_factor          | Int    | _todo_  
+.configuration.wd_exponent          | Int    | _todo_  
+.configuration.wd_control_temp      | Int    | _todo_  
+.configuration.climate_zone         | Int    | _todo_  
+.configuration.wd_temp_offs         | Int    | _todo_  
+.configuration.dhw_legion_day       | Int    | _todo_  
+.configuration.dhw_legion_time      | Int    | _todo_  
+.configuration.dhw_boiler_cap       | Int    | _todo_  
+.configuration.ch_building_size     | Int    | _todo_  
+.configuration.ch_heating_type      | Int    | _todo_  
+.configuration.ch_isolation         | Int    | _todo_  
+.configuration.installer_id         | Int    | _todo_  
+.configuration.disp_brightness      | Int    | _todo_  
+.configuration.ch_mode_vacation     | Int    | _todo_  
+.configuration.ch_mode_extend       | Int    | _todo_  
+.configuration.support_contact      | Int    | _todo_  
+.configuration.privacy_mode         | Int    | _todo_  
+.configuration.ch_max_set           | Int    | _todo_  
+.configuration.ch_min_set           | Int    | _todo_  
+.configuration.dhw_max_set          | Int    | _todo_  
+.configuration.dhw_min_set          | Int    | _todo_  
+.configuration.mu                   | Int    | _todo_  
+.configuration.dhw_legion_enabled   | Int    | _todo_  
+.configuration.frost_prot_enabled   | Int    | _todo_  
+.configuration.frost_prot_temp_outs | Int    | _todo_  
+.configuration.frost_prot_temp_room | Int    | _todo_  
+.configuration.wdr_temps_influence  | Int    | _todo_  
+.configuration.max_preheat          | Int | _todo_  
+                                    | -      | 
+.wifi_scan.ssid_list[]          | []     | List of Wifi network SSID's found  
+.wifi_scan.ssid_list[].SSID     | String | Wifi SSID  
+.wifi_scan.ssid_list[].RSSI     | Int    | Wifi signal strength  
+.wifi_scan.ssid_list[].SECURITY | Int    | Type of security (2=WPA)  
 
 Glossary:
 
