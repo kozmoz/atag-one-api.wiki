@@ -75,10 +75,10 @@ Example
 
 Data model of JSON response.
 
-Name                  | Type   | Required |                 Description
-:---------------------|:-------|:--------:|:--------------------------------------------------
-pair_reply.seqnr      | Int    |    Y     | Set to 1
-pair_reply.acc_status | Int    |    Y     | Result of auth request. 1=pending, 2=granted, 3=denied
+Name                  | Type   | Description
+:---------------------|:-------|:------------------------------------------------------
+pair_reply.seqnr      | Int    | Set to 1
+pair_reply.acc_status | Int    | Result of auth request. 1=pending, 2=granted, 3=denied
 
 When access status is *pending*, the user has not yet granted or denied the authorization request.
 
