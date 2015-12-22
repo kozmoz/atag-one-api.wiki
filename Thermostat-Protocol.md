@@ -164,26 +164,83 @@ Name                      | Type   | Description
 .report.device_errors     | String | Device error message
 .report.boiler_errors     | String | Boiler error message
 .report.room_temp         | Int    | Current room temperature 
-.report.outside_temp      | Int    | Outside temperature
+.report.outside_temp      | Int    | Current outside temperature
 .report.dbg_outside_temp  | Int    | _todo_
 .report.pcb_temp          | Int    | Printed Circuit Board temperature? 
 .report.ch_setpoint       | Int    | Central Heating setpoint temperature
 .report.dhw_water_temp    | Int    | Domestic Hot Water temperature
-.report.ch_water_temp     | Int    | Domestic Hot Water temperature 
+.report.ch_water_temp     | Int    | Central Heating Water temperature 
 .report.dhw_water_pres    | Int    | Domestic Hot Water pressure 
 .report.ch_water_pres     | Int    | Central Heating water pressure
 .report.ch_return_temp    | Int    | Central Heating return temperature 
 .report.boiler_status     | Int    | _todo_
 .report.boiler_config     | Int    | _todo_
 .report.ch_time_to_temp   | Int    | Central Heating time to temperature?
-.report.shown_set_temp    | Int    | Target temperature in display 
+.report.shown_set_temp    | Int    | Central Heating Target temperature 
 .report.power_cons        | Int    | Power consumption?
 .report.rssi              | Int    | Received signal strength indication?
 .report.current           | Int    | _todo_
 .report.voltage           | Int    | _todo_
 .report.resets            | Int    | _todo_
 .report.memory_allocation | Int    | _todo_
-                          |        | 
+                          | -      | 
+.control.ch_status          | Int    | _todo_
+.control.ch_control_mode    | Int    | _todo_
+.control.ch_mode            | Int    | _todo_
+.control.ch_mode_duration   | Int    | _todo_
+.control.ch_mode_temp       | Int    | Central Heating target temperature
+.control.dhw_temp_setp      | Int    | DHW temperature setpoint
+.control.dhw_status         | Int    | _todo_
+.control.dhw_mode           | Int    | _todo_
+.control.dhw_mode_temp      | Int    | DHW taregt temperature
+.control.weather_temp       | Int    | Current outside temperature
+.control.weather_status     | Int    | _todo_
+.control.vacation_duration  | Int    | _todo_
+.control.extend_duration    | Int    | _todo_
+.control.fireplace_duration | Int    | _todo_
+                          | -      | 
+/schedules                | -      | 
+.ch_schedule.base_temp    | Int    | Central Heating schedule base temperature 
+.ch_schedule.entries      | Int[]  | _todo_
+.dhw_schedule.base_temp   | Int    | DHW schedule base temperature
+.dhw_schedule.entries     | Int[]  | _todo_
+                          | -      | 
+.configuration.report_url   | String | URL of location the thermostat reports to (SSL/https)
+.configuration.download_url | String | URL for firmware updates (http)  
+.configuration.boiler_id    | String | Boiler ID  
+.configuration.boiler_det_type | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+.configuration.language | Int | _todo_  
+
 Glossary:
 
 Abbreviation | Description
@@ -342,7 +399,7 @@ Example of full JSON response.
     "configuration": {
       "report_url": "https://reportprd.atag-one.com:443/api/message",
       "download_url": "http://firmware.atag-one.com:80/R42",
-      "boiler_id": "P154130071",
+      "boiler_id": "P154230065",
       "boiler_det_type": 1,
       "language": 0,
       "pressure_unit": 0,
