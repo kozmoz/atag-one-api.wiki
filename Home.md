@@ -77,7 +77,7 @@ Data model of JSON response.
 
 Name                  | Type   | Description
 :---------------------|:-------|:------------------------------------------------------
-pair_reply.seqnr      | Int    | Set to 1
+pair_reply.seqnr      | Int    | Same as request
 pair_reply.acc_status | Int    | Result of auth request. 1=*pending*, 2=*granted*, 3=*denied*
 
 When access status is *pending*, the user has not yet granted or denied the authorization request.
@@ -113,12 +113,13 @@ Retrieve schedules, configuration, reports, status and info about wifi networks.
 Data model of REST JSON body payload.  
 *All fields are required.*
 
-Name                    | Type   | Description
-:-----------------------|:-------|:----------------------------------------------------
-/retrieve_message       | -      | 
-.seqnr                  | Int    | Set to 1
-.device_id              | String | Unique identification of connecting device (See Authorization)
-.info                   | Int    | Type of information request
+Name                       | Type   | Description
+:--------------------------|:-------|:----------------------------------------------------
+/retrieve_message          | -      | 
+.seqnr                     | Int    | Set to 1
+.account_auth.user_account | String | Y | Email address of Atag Portal account. May be empty
+.account_auth.mac_address  | String | Y | Unique identification of connecting device (See Authorization)
+.info                      | Int    | Type of information request
 
 The types of information requests:
 - 01 = Control
@@ -137,11 +138,13 @@ Example
 {
 	"retrieve_message": {
 		"seqnr": 0,
-		"device_id": "6808-1401-3109_15-30-001-123",
+        "account_auth": {
+            "user_account": "email@gmail.com",
+            "mac_address": "A1:12:18:B6:E2:99",
+        },
 		"info": 18
 	}
 }
-
 ```
 
 **Success Response**
@@ -152,15 +155,15 @@ All temperatures are degrees celsius, round by one decimal.
 Name                      | Type   | Description
 :-------------------------|:-------|:------------------------------------------------------
 /retrieve_reply           | -      | 
-.seqnr                    | Int    | Set to 0
+.seqnr                    | Int    | Same as request
 .acc_status               | Int    | Result of auth request. 1=*pending*, 2=*granted*, 3=*denied*
                           | -      | 
 .status.device_id         | String | Unique identification of connecting device
 .status.device_status     | Int    | _todo_
 .status.connection_status | Int    | _todo_
-.status.date_time         | Long   | Current time in seconds sinds 2000
+.status.date_time         | Int    | Current time in seconds sinds 2000
                           | -      | 
-.report.report_time       | Long   | Report time in seconds sinds 2000
+.report.report_time       | Int   | Report time in seconds sinds 2000
 .report.burning_hours     | Int    | Total operating hours
 .report.device_errors     | String | Device error message
 .report.boiler_errors     | String | Boiler error message
@@ -485,5 +488,88 @@ Example of full JSON response.
 }
 ```
 
+### Update Info
+
+Update schedules, configuration and control.
+
+**URL** 
+
+    http://<host>:10000/update
+
+**Method**
+
+    POST
+
+**Payload**
+
+Data model of REST JSON body payload.  
+*All fields are required.*
+
+Name               | Type   | Required | Description
+:------------------|:-------|:--------:|:----------------------------------------------------
+/update_message    | -      |          |
+.seqnr             | Int    |    Y     | Set to 0
+.account_auth.user_account | String | Y | Email address of Atag Portal account. May be empty
+.account_auth.mac_address  | String | Y | Unique identification of connecting device (See Authorization)
+.device            | Object |    N     | _todo_
+.status            | Object |    N     | _todo_
+.report            | Object |    N     | _todo_
+.configuration     | Object |    N     | Configuration object to save
+.schedules         | Object |    N     | Schedule to save
+.control           | Object |    N     | Control value to set, e.g. target temperature
+
+Example of setting the target temperature to 18 degrees celsius:
+
+``` JSON
+{
+  "update_message": {
+    "seqnr": 0,
+    "account_auth": {
+      "user_account": "email@gmail.com",
+      "mac_address": "A1:12:18:B6:E2:99"
+    },
+    "device": null,
+    "status": null,
+    "report": null,
+    "configuration": null,
+    "schedules": null,
+    "control": {
+      "ch_mode_temp": 17
+    }
+  }
+}
+```
+
+**Success Response**
+
+Data model of example JSON response.  
+
+Name                      | Type   | Description
+:-------------------------|:-------|:------------------------------------------------------
+/update_reply             | -      | 
+.seqnr                    | Int    | Same as request
+.acc_status               | Int    | Result of auth request. 1=*pending*, 2=*granted*, 3=*denied*
+                          | -      | 
+.status.device_id         | String | Unique identification of thermostat
+.status.device_status     | Int    | _todo_
+.status.connection_status | Int    | _todo_
+.status.date_time         | Int    | Current time in seconds sinds 2000
+
+Example of full JSON response.
+
+``` JSON
+{
+  "update_reply": {
+    "seqnr": 0,
+    "status": {
+      "device_id": "6808-1401-3109_15-30-001-123",
+      "device_status": 16385,
+      "connection_status": 23,
+      "date_time": 504142115
+    },
+    "acc_status": 2
+  }
+}
+```
 ---
 JSON documentation is loosely based on template https://bocoup.com/weblog/documenting-your-api
