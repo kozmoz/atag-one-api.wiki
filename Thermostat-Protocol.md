@@ -153,12 +153,12 @@ Name                      | Type   | Description
 :-------------------------|:-------|:------------------------------------------------------
 /retrieve_reply           | -      | 
 .seqnr                    | Int    | Set to 0
-                          |        | 
+                          | -      | 
 .status.device_id         | String | Unique identification of connecting device (See Authorization)
 .status.device_status     | Int    | _todo_
 .status.connection_status | Int    | _todo_
 .status.date_time         | Long   | Current time in seconds sinds 2000
-                          |        | 
+                          | -      | 
 .report.report_time       | Long   | Report time in seconds sinds 2000
 .report.burning_hours     | Int    | Total operating hours
 .report.device_errors     | String | Device error message
@@ -184,10 +184,11 @@ Name                      | Type   | Description
 .report.resets            | Int    | _todo_
 .report.memory_allocation | Int    | _todo_
                           |        | 
-Verklarende woordenlijst
+Glossary:
 
 Abbreviation | Description
 :------------|:--------------------------------------------------------------------------------------
+  CH         | Central Heating (CH)
   DHW        | Water heated for uses other than space heating is also called domestic hot water (DHW)
 
 
