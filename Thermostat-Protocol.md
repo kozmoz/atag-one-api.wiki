@@ -120,7 +120,7 @@ Name                    | Type   | Description
 .device_id              | String | Unique identification of connecting device (See Authorization)
 .info                   | Int    | Type of information request
 
-The types of information requests are:
+The types of information requests:
 - 01 = Control
 - 02 = Schedules
 - 04 = Configuration
@@ -128,7 +128,7 @@ The types of information requests are:
 - 16 = Status
 - 32 = Wifi scan
 
-To receive more than one type of message at the same time, the message types can be added. 
+To receive more than one type of message at the same time, the message types can be added up. 
 To request e.g. both *schedules* and *status*, the type of information request is 02 + 16 = *18*. 
 
 Example
