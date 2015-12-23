@@ -210,7 +210,7 @@ Name                      | Type   | Description
 .configuration.download_url         | String | URL for firmware updates (http)  
 .configuration.boiler_id            | String | Boiler ID  
 .configuration.boiler_det_type      | Int    | _todo_  
-.configuration.language             | Int    | _todo_  
+.configuration.language             | Int    | Thermostat language; 0=Dutch, 1=English, 2=French, 3=Italian, 4=German
 .configuration.pressure_unit        | Int    | _todo_  
 .configuration.temp_unit            | Int    | _todo_  
 .configuration.time_format          | Int    | _todo_  
