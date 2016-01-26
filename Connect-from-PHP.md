@@ -5,6 +5,20 @@ Example PHP file.
 1. Create MySQL query
 1. Insert values into database
 
+First create a database, database credentials and a database table (MySQL table example):
+
+``` SQL
+CREATE TABLE `Report ` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `timestamp` datetime NOT NULL,
+  `roomTemperature` double NOT NULL DEFAULT '0',
+  `targetTemperature` double NOT NULL DEFAULT '0',
+  `chSetpoint` double NOT NULL DEFAULT '0',
+  `flameStatus` int(11) NOT NULL DEFAULT '0',  
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+```
+
 ``` PHP
 <?php
 /**
