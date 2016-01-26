@@ -1,10 +1,3 @@
-Example PHP file. 
-
-1. Get diagnostics
-1. Parse JSON response
-1. Create MySQL query
-1. Insert values into database
-
 First create a database, database credentials and a database table (MySQL table example):
 
 ``` SQL
@@ -18,6 +11,13 @@ CREATE TABLE `Report ` (
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
 ```
+
+Example PHP file. 
+
+1. Get diagnostics
+1. Parse JSON response
+1. Create MySQL query
+1. Insert values into database
 
 ``` PHP
 <?php
