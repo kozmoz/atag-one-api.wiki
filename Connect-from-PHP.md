@@ -1,7 +1,7 @@
 First create a database, database credentials and a database table (MySQL table example):
 
 ``` SQL
-CREATE TABLE `Report ` (
+CREATE TABLE `Report` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `timestamp` datetime NOT NULL,
   `roomTemperature` double NOT NULL DEFAULT '0',
