@@ -166,7 +166,7 @@ Name                      | Type   | Description
 .report.boiler_errors     | String | Boiler error message
 .report.room_temp         | Int    | Current room temperature 
 .report.outside_temp      | Int    | Current outside temperature
-.report.dbg_outside_temp  | Int    | _todo_
+.report.dbg_outside_temp  | Int    | Avarage outside temperature
 .report.pcb_temp          | Int    | Printed Circuit Board temperature? 
 .report.ch_setpoint       | Int    | Central Heating setpoint temperature
 .report.dhw_water_temp    | Int    | Domestic Hot Water temperature
