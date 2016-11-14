@@ -3,6 +3,8 @@
 
 It has two modes of operation; i.e. _Local_ and _Remote_. When in local mode, it finds the thermostat in the local network automatically. When in remote mode, it connects to the ATAG One portal.
 
+See also the project website for more details: http://atag.one 
+
 # API Features
 
 * Get diagnostic data (Local and Remote)
