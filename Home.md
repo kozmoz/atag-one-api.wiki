@@ -8,6 +8,16 @@ It has two modes of operation; i.e. _Local_ and _Remote_. When in local mode, it
 * Get diagnostic data (Local and Remote)
 * Set target temperature (Local and Remote)
 
+# Usage
+
+Find the Atag ONE device within the local network and display all available diagnostic options.
+
+    $ java -jar atag-one.jar
+
+Display the list of all options possible:
+
+    $ java -jar atag-one.jar --help
+
 # Programming Languages
  
 The ATAG One API library is written in Java and can run on any device where a JVM is available. It requires Java version 6 or above. 
