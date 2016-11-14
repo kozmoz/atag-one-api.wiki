@@ -3,12 +3,12 @@
 
 It has two modes of operation; i.e. _Local_ and _Remote_. When in local mode, it finds the thermostat in the local network automatically. When in remote mode, it connects to the ATAG One portal.
 
-# Features
+# API Features
 
 * Get diagnostic data (Local and Remote)
 * Set target temperature (Local and Remote)
 
-# Languages
+# Programming Languages
  
 The ATAG One API library is written in Java and can run on any device where a JVM is available. It requires Java version 6 or above. 
 
@@ -30,4 +30,6 @@ Link to repository: https://github.com/kozmoz/atag-one-api-examples
 * [Java Local Advanced 1](https://github.com/kozmoz/atag-one-api-examples/blob/master/src/main/java/ReadAtagOneLocalAdvanced1.java) - Find thermostat, show IP address and device ID, local network
 * [Java Remote Advanced 2](https://github.com/kozmoz/atag-one-api-examples/blob/master/src/main/java/ReadAtagOneLocalAdvanced2.java) - Connect to manually configured thermostat, get diagnostics
 
-For details see [[Thermostat Protocol|Thermostat-Protocol]]
+# Protocol Details
+
+For technical details see [[Thermostat Protocol|Thermostat-Protocol]]
