@@ -143,7 +143,7 @@ Example
 ``` JSON
 {
 	"retrieve_message": {
-		"seqnr": 0,
+		"seqnr": 1,
 		"device_id": "6808-1401-3109_15-30-001-123",
 		"info": 18
 	}
@@ -159,8 +159,8 @@ All temperatures are degrees celsius, round by one decimal.
 Name                      | Type   | Description
 :-------------------------|:-------|:------------------------------------------------------
 /retrieve_reply           | -      | 
-.seqnr                    | Int    | Set to 0
-.acc_status               | Int    | Result of auth request. 1=*pending*, 2=*granted*, 3=*denied*
+.seqnr                    | Int    | Set to 1 (copy of request seqnr value)
+.acc_status               | Int    | Result of auth request. 0=*n/a*, 1=*pending*, 2=*granted*, 3=*denied*
                           | -      | 
 .status.device_id         | String | Unique id of connecting device
 .status.device_status     | Int    | _todo_
