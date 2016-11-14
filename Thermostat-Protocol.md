@@ -46,11 +46,11 @@ Name                    | Type   | Description
 /pair_message           | -   | 
 .seqnr                  | Int    | Set to 1
 /pair_message/account_auth | -   | 
-.user_account | String | Email address of Atag Portal account. May be empty
-. mac_address | String | Unique identification of connecting device
+.user_account | String | Email of Atag Portal account. May be empty
+. mac_address | String | Unique id of connecting device
 /pair_message/accounts  | -   | 
-.entries[].user_account | String | Email address of Atag Portal account. May be empty (same contents as above)
-.entries[].mac_address  | String | Unique identification of connecting device (same contents as above)
+.entries[].user_account | String | Email of Atag Portal account. May be empty (same as above)
+.entries[].mac_address  | String | Unique id of connecting device (same as above)
 .entries[].device_name  | String | Name to show on thermostat display
 .entries[].account_type | Int    | Type of account. 0 = user, 1 = service
 
@@ -162,7 +162,7 @@ Name                      | Type   | Description
 .seqnr                    | Int    | Set to 0
 .acc_status               | Int    | Result of auth request. 1=*pending*, 2=*granted*, 3=*denied*
                           | -      | 
-.status.device_id         | String | Unique identification of connecting device
+.status.device_id         | String | Unique id of connecting device
 .status.device_status     | Int    | _todo_
 .status.connection_status | Int    | _todo_
 .status.date_time         | Long   | Current time in seconds sinds 2000
