@@ -84,8 +84,8 @@ Data model of JSON response.
 
 Name                  | Type   | Description
 :---------------------|:-------|:------------------------------------------------------
-pair_reply.seqnr      | Int    | Set to 1
-pair_reply.acc_status | Int    | Result of auth request. 1=*pending*, 2=*granted*, 3=*denied*
+pair_reply.seqnr      | Int    | Set to 1 (copy of request seqnr value)
+pair_reply.acc_status | Int    | Result of auth request. 0=*n/a*, 1=*pending*, 2=*granted*, 3=*denied*
 
 When access status is *pending*, the user has not yet granted or denied the authorization request.
 
