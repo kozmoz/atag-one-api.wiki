@@ -45,9 +45,12 @@ Name                    | Type   | Description
 :-----------------------|:-------|:----------------------------------------------------
 /pair_message           | -   | 
 .seqnr                  | Int    | Set to 1
+/pair_message/account_auth | -   | 
+.user_account | String | Email address of Atag Portal account. May be empty
+. mac_address | String | Unique identification of connecting device
 /pair_message/accounts  | -   | 
-.entries[].user_account | String | Email address of Atag Portal account. May be empty
-.entries[].mac_address  | String | Unique identification of connecting device
+.entries[].user_account | String | Email address of Atag Portal account. May be empty (same contents as above)
+.entries[].mac_address  | String | Unique identification of connecting device (same contents as above)
 .entries[].device_name  | String | Name to show on thermostat display
 .entries[].account_type | Int    | Type of account. 0 = user, 1 = service
 
@@ -57,6 +60,10 @@ Example
 {
 	"pair_message": {
 		"seqnr": 1,
+		"account_auth": {
+			"user_account": "",
+			"mac_address": "A1:12:18:B6:E2:99"
+		},
 		"accounts": {
 			"entries": [
 				{
