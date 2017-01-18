@@ -181,7 +181,7 @@ Name                      | Type   | Description
 .report.dhw_water_pres    | Int    | Domestic Hot Water pressure 
 .report.ch_water_pres     | Int    | Central Heating water pressure
 .report.ch_return_temp    | Int    | Central Heating return temperature 
-.report.boiler_status     | Int    | _todo_
+.report.boiler_status     | Int    | boilerHeating = (boiler_status&8)==8; chHeating = (boiler_status&2)==2; dhwHeating = (boiler_status&4)==4;
 .report.boiler_config     | Int    | _todo_
 .report.ch_time_to_temp   | Int    | Central Heating time to temperature?
 .report.shown_set_temp    | Int    | Central Heating Target temperature 
