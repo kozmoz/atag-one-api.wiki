@@ -161,12 +161,10 @@ Name                      | Type   | Description
 /retrieve_reply           | -      | 
 .seqnr                    | Int    | Set to 1 (copy of request seqnr value)
 .acc_status               | Int    | Result of auth request. 0=*n/a*, 1=*pending*, 2=*granted*, 3=*denied*
-                          | -      | 
 .status.device_id         | String | Unique id of connecting device
 .status.device_status     | Int    | _todo_
 .status.connection_status | Int    | _todo_
 .status.date_time         | Long   | Current time in seconds sinds 2000
-                          | -      | 
 .report.report_time       | Long   | Report time in seconds sinds 2000
 .report.burning_hours     | Int    | Total operating hours
 .report.device_errors     | String | Device error message
@@ -181,7 +179,7 @@ Name                      | Type   | Description
 .report.dhw_water_pres    | Int    | Domestic Hot Water pressure 
 .report.ch_water_pres     | Int    | Central Heating water pressure
 .report.ch_return_temp    | Int    | Central Heating return temperature 
-.report.boiler_status     | Int    | _todo_
+.report.boiler_status     | Int    | boilerHeating = (boiler_status&8)==8; chHeating = (boiler_status&2)==2; dhwHeating = (boiler_status&4)==4;
 .report.boiler_config     | Int    | _todo_
 .report.ch_time_to_temp   | Int    | Central Heating time to temperature?
 .report.shown_set_temp    | Int    | Central Heating Target temperature 
@@ -191,7 +189,6 @@ Name                      | Type   | Description
 .report.voltage           | Int    | _todo_
 .report.resets            | Int    | _todo_
 .report.memory_allocation | Int    | _todo_
-                          | -      | 
 .control.ch_status          | Int    | _todo_
 .control.ch_control_mode    | Int    | _todo_
 .control.ch_mode            | Int    | _todo_
@@ -206,13 +203,11 @@ Name                      | Type   | Description
 .control.vacation_duration  | Int    | _todo_
 .control.extend_duration    | Int    | _todo_
 .control.fireplace_duration | Int    | _todo_
-                          | -      | 
 /schedules                | -      | 
 .ch_schedule.base_temp    | Int    | Central Heating schedule base temperature 
 .ch_schedule.entries      | Int[]  | _todo_
 .dhw_schedule.base_temp   | Int    | DHW schedule base temperature
 .dhw_schedule.entries     | Int[]  | _todo_
-                          | -      | 
 .configuration.report_url           | String | URL of location the thermostat reports to (SSL/https)
 .configuration.download_url         | String | URL for firmware updates (http)  
 .configuration.boiler_id            | String | Boiler ID  
@@ -259,7 +254,6 @@ Name                      | Type   | Description
 .configuration.frost_prot_temp_room | Int    | _todo_  
 .configuration.wdr_temps_influence  | Int    | _todo_  
 .configuration.max_preheat          | Int | _todo_  
-                                    | -      | 
 .wifi_scan.ssid_list[]          | []     | List of Wifi network SSID's found  
 .wifi_scan.ssid_list[].SSID     | String | Wifi SSID  
 .wifi_scan.ssid_list[].RSSI     | Int    | Wifi signal strength  
