@@ -223,7 +223,7 @@ Name                      | Type   | Description
 .configuration.comfort_settings     | Int    | _todo_  
 .configuration.room_temp_offs       | Int    | _todo_  
 .configuration.outs_temp_offs       | Int    | _todo_  
-.configuration.ch_temp_max          | Int    | _todo_  
+.configuration.ch_temp_max          | Int    | Max CH flow temperature (maximum CV aanvoertemperatuur)
 .configuration.ch_vacation_temp     | Int    | _todo_  
 .configuration.start_vacation       | Int    | _todo_  
 .configuration.wd_k_factor          | Int    | _todo_  
@@ -243,8 +243,8 @@ Name                      | Type   | Description
 .configuration.ch_mode_extend       | Int    | _todo_  
 .configuration.support_contact      | Int    | _todo_  
 .configuration.privacy_mode         | Int    | _todo_  
-.configuration.ch_max_set           | Int    | _todo_  
-.configuration.ch_min_set           | Int    | _todo_  
+.configuration.ch_max_set           | Int    | Real max flow temperature (absolute max aanvoertemperatuur, ch_temp_max de relatieve)
+.configuration.ch_min_set           | Int    | Real min flow temperature (absolute minimum aanvoertemperatuur)
 .configuration.dhw_max_set          | Int    | _todo_  
 .configuration.dhw_min_set          | Int    | _todo_  
 .configuration.mu                   | Int    | _todo_  
