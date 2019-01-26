@@ -1,7 +1,7 @@
 # Introduction
-**ATAG One API** is a Java library and command line tool to easily get diagnostic data from or set the target temperature at your ATAG One thermostat.
+**ATAG One API** is a Java library and command line tool to easily get diagnostic data from or set the target temperature on your ATAG One thermostat.
 
-It has two modes of operation; i.e. _Local_ and _Remote_. When in local mode, it finds the thermostat in the local network automatically. When in remote mode, it connects to the ATAG One portal.
+It has two modes of operation; i.e. _Local_ and _Remote_. In local mode, it tries to find the thermostat within the local network. When in remote mode, it connects to the ATAG One portal.
 
 See also the project website for more details: http://atag.one 
 
