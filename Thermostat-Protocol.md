@@ -134,6 +134,7 @@ The types of information requests:
 - 08 = Report
 - 16 = Status
 - 32 = Wifi scan
+- 64 = Report details
 
 To receive more than one type of message at the same time, the message types can be added up. 
 To request e.g. both *schedules* and *status*, the type of information request is 02 + 16 = *18*. 
@@ -171,8 +172,8 @@ Name                      | Type   | Description
 .report.boiler_errors     | String | Boiler error message
 .report.room_temp         | Int    | Current room temperature 
 .report.outside_temp      | Int    | Current outside temperature
-.report.dbg_outside_temp  | Int    | Avarage outside temperature
-.report.pcb_temp          | Int    | Printed Circuit Board temperature? 
+.report.dbg_outside_temp  | Int    | Current box temperature?
+.report.pcb_temp          | Int    | Current Internal circuit board temperature 
 .report.ch_setpoint       | Int    | Central Heating setpoint temperature
 .report.dhw_water_temp    | Int    | Domestic Hot Water temperature
 .report.ch_water_temp     | Int    | Central Heating Water temperature 
@@ -184,11 +185,40 @@ Name                      | Type   | Description
 .report.ch_time_to_temp   | Int    | Central Heating time to temperature?
 .report.shown_set_temp    | Int    | Central Heating Target temperature 
 .report.power_cons        | Int    | Power consumption?
+.report.tout_avg          | Int    | Average outside temperature
 .report.rssi              | Int    | Received signal strength indication?
 .report.current           | Int    | _todo_
 .report.voltage           | Int    | _todo_
+.report.charge_status     | Int    | _todo_
+.report.lmuc_burner_starts | Int   | _todo_
+.report.dhw_flow_rate     | Int    | _todo_
 .report.resets            | Int    | _todo_
 .report.memory_allocation | Int    | _todo_
+.report.details.boiler_temp | Int  | Current boiler temperature
+.report.details.boiler_return_temp | Int    | Current boiler return temperature
+.report.details.min_mod_level | Int  | Minimal modulation level
+.report.details.rel_mod_level | Int  | Relative modulation level
+.report.details.boiler_capacity | Int | Boiler capacity
+.report.details.target_temp | Int    | Target temperature
+.report.details.overshoot   | Int    | _todo_
+.report.details.max_boiler_temp | Int | Maximal boiler temperature
+.report.details.alpha_used  | Int    | _todo_
+.report.details.regulation_state | Int | _todo_
+.report.details.ch_m_dot_c  | Int    | _todo_
+.report.details.c_house     | Int    | _todo_
+.report.details.r_rad       | Int    | _todo_
+.report.details.r_env       | Int    | _todo_
+.report.details.alpha       | Int    | _todo_
+.report.details.alpha_max   | Int    | _todo_
+.report.details.delay       | Int    | _todo_
+.report.details.mu          | Int    | _todo_
+.report.details.threshold_offs | Int | _todo_
+.report.details.wd_k_factor | Int    | _todo_
+.report.details.wd_exponent | Int    | _todo_
+.report.details.lmuc_burner_hours | Int | _todo_
+.report.details.lmuc_dhw_hours | Int | _todo_
+.report.details.KP          | Int    | _todo_
+.report.details.KI          | Int    | _todo_
 .control.ch_status          | Int    | _todo_
 .control.ch_control_mode    | Int    | _todo_
 .control.ch_mode            | Int    | _todo_
