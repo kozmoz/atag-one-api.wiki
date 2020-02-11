@@ -184,7 +184,7 @@ Name                      | Type   | Description
 .report.boiler_config     | Int    | _todo_
 .report.ch_time_to_temp   | Int    | Central Heating time to temperature?
 .report.shown_set_temp    | Int    | Central Heating Target temperature 
-.report.power_cons        | Int    | Power consumption?
+.report.power_cons        | Int    | Gas usage
 .report.tout_avg          | Int    | Average outside temperature
 .report.rssi              | Int    | Received signal strength indication?
 .report.current           | Int    | _todo_
