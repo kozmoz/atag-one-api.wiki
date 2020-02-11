@@ -219,7 +219,7 @@ Name                      | Type   | Description
 .report.details.lmuc_dhw_hours | Int | _todo_
 .report.details.KP          | Int    | _todo_
 .report.details.KI          | Int    | _todo_
-.control.ch_status          | Int    | _todo_
+.control.ch_status          | Int    | &4 = heating ch active
 .control.ch_control_mode    | Int    | _todo_
 .control.ch_mode            | Int    | 1 = manual, 2 = schedule 
 .control.ch_mode_duration   | Int    | _todo_
