@@ -229,7 +229,7 @@ Name                      | Type   | Description
 .control.dhw_mode           | Int    | _todo_
 .control.dhw_mode_temp      | Int    | DHW taregt temperature
 .control.weather_temp       | Int    | Current outside temperature
-.control.weather_status     | Int    | _todo_
+.control.weather_status     | Int    | 1 = clear night, 2 = rain, 3 = snow, 4 = todo, 5 = strong wind, 6 = misty, 7 = cloudy, 8 = partly cloudy day, 9 = partly cloudy night, 0 = sunny
 .control.vacation_duration  | Int    | _todo_
 .control.extend_duration    | Int    | _todo_
 .control.fireplace_duration | Int    | _todo_
