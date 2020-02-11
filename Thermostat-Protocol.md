@@ -221,7 +221,7 @@ Name                      | Type   | Description
 .report.details.KI          | Int    | _todo_
 .control.ch_status          | Int    | _todo_
 .control.ch_control_mode    | Int    | _todo_
-.control.ch_mode            | Int    | _todo_
+.control.ch_mode            | Int    | 1 = manual, 2 = schedule 
 .control.ch_mode_duration   | Int    | _todo_
 .control.ch_mode_temp       | Int    | Central Heating target temperature
 .control.dhw_temp_setp      | Int    | DHW temperature setpoint
