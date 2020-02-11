@@ -136,7 +136,7 @@ The types of information requests:
 - 32 = Wifi scan
 - 64 = Report details
 
-To receive more than one type of message at the same time, the message types can be added up. 
+Add up the message numbers to receive more than one type of message at the same time. 
 To request e.g. both *schedules* and *status*, the type of information request is 02 + 16 = *18*. 
 
 Example
