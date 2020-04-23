@@ -187,8 +187,8 @@ Name                      | Type   | Description
 .report.power_cons        | Int    | Gas usage
 .report.tout_avg          | Int    | Average outside temperature
 .report.rssi              | Int    | Received signal strength indication?
-.report.current           | Int    | _todo_
-.report.voltage           | Int    | _todo_
+.report.current           | Int    | Some ATAG One types have a battery, this is the current in and out of battery
+.report.voltage           | Int    | Some ATAG One types have a battery, this is the battery voltage
 .report.charge_status     | Int    | _todo_
 .report.lmuc_burner_starts | Int   | _todo_
 .report.dhw_flow_rate     | Int    | _todo_
