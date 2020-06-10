@@ -221,7 +221,7 @@ Name                      | Type   | Description
 .report.details.KI          | Int    | _todo_
 .control.ch_status          | Int    | &4 = heating ch active
 .control.ch_control_mode    | Int    | _todo_
-.control.ch_mode            | Int    | 1 = manual, 2 = schedule 
+.control.ch_mode            | Int    | "Standby" : 0, "Manual" : 1, "Automatic" : 2, "Vacation" : 3, "Extend" : 4,    "Fireplace" : 5
 .control.ch_mode_duration   | Int    | _todo_
 .control.ch_mode_temp       | Int    | Central Heating target temperature
 .control.dhw_temp_setp      | Int    | DHW temperature setpoint
