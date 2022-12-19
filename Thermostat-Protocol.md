@@ -197,7 +197,7 @@ Name                      | Type   | Description
 .report.details.boiler_temp | Int  | Current boiler temperature
 .report.details.boiler_return_temp | Int    | Current boiler return temperature
 .report.details.min_mod_level | Int  | Minimal modulation level
-.report.details.rel_mod_level | Int  | Relative modulation level
+.report.details.rel_mod_level | Int  | Relative modulation level. A value between 0 and 100.
 .report.details.boiler_capacity | Int | Boiler capacity
 .report.details.target_temp | Int    | Target temperature
 .report.details.overshoot   | Int    | _todo_
