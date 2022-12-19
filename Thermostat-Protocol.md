@@ -184,7 +184,7 @@ Name                      | Type   | Description
 .report.boiler_config     | Int    | _todo_
 .report.ch_time_to_temp   | Int    | Central Heating time to temperature?
 .report.shown_set_temp    | Int    | Central Heating Target temperature 
-.report.power_cons        | Int    | Current gas flow. Probably deciliter per hour. Divide by 10.000 to get m³/h which makes most sense for gas consumption.
+.report.power_cons        | Int    | Current gas flow. Probably deciliter/h. Divide by 10.000 to get m³/h, which makes most sense for gas consumption.
 .report.tout_avg          | Int    | Average outside temperature
 .report.rssi              | Int    | Received signal strength indication?
 .report.current           | Int    | Some ATAG One types have a battery, this is the current in and out of battery
